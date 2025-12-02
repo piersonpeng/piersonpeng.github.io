@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Traffic Proxy Plugin</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+        .last-updated {
+            color: #7f8c8d;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+    <p class="last-updated">Last Updated: <span id="date"></span></p>
+    
+    <h2>Introduction</h2>
+    <p>This Privacy Policy describes how the Traffic Proxy Plugin ("the Extension") handles user data. We are committed to protecting your privacy and ensuring transparency about our data practices.</p>
+    
+    <h2>Data Collection</h2>
+    <p><strong>The Extension does not collect, transmit, or store any personal data or browsing information on external servers.</strong></p>
+    
+    <h2>Local Storage</h2>
+    <p>The Extension uses Chrome's local storage API to store the following information on your device:</p>
+    <ul>
+        <li><strong>Proxy Configuration:</strong> IP address and port of your proxy server</li>
+        <li><strong>Recording Settings:</strong> Recording tags, recording mode preferences, and filter patterns</li>
+        <li><strong>Extension State:</strong> Current recording status (stopped/recording/paused)</li>
+    </ul>
+    <p>All this data is stored locally in your browser and is never transmitted to any external server or third party.</p>
+    
+    <h2>Network Traffic</h2>
+    <p>The Extension redirects your browser traffic to a proxy server that you configure. The Extension does not:</p>
+    <ul>
+        <li>Intercept or store network traffic data</li>
+        <li>Access the content of your network requests</li>
+        <li>Transmit any data to servers controlled by the Extension developers</li>
+    </ul>
+    <p>All traffic routing is handled locally by your browser, and any data processing is performed by your own proxy server.</p>
+    
+    <h2>Permissions Usage</h2>
+    <p>The Extension requires the following permissions:</p>
+    <ul>
+        <li><strong>proxy:</strong> To redirect traffic to your configured proxy server</li>
+        <li><strong>storage:</strong> To save your configuration preferences locally</li>
+        <li><strong>declarativeNetRequest:</strong> To add custom headers (X-Recording-Tag) to requests</li>
+        <li><strong>webRequest:</strong> To intercept and modify HTTP requests</li>
+        <li><strong>tabs:</strong> To access tab information for status display</li>
+        <li><strong>scripting:</strong> To inject content scripts into web pages</li>
+        <li><strong>&lt;all_urls&gt;:</strong> To access all websites for traffic redirection</li>
+    </ul>
+    <p>These permissions are used solely for the Extension's core functionality and are not used to collect or transmit user data.</p>
+    
+    <h2>Third-Party Services</h2>
+    <p>The Extension does not use any third-party analytics services, advertising networks, or data collection services.</p>
+    
+    <h2>Data Sharing</h2>
+    <p>The Extension does not share any data with third parties. All data remains on your local device.</p>
+    
+    <h2>User Control</h2>
+    <p>You have full control over:</p>
+    <ul>
+        <li>Which proxy server to use</li>
+        <li>When to start, pause, or stop recording</li>
+        <li>What recording tags to use</li>
+        <li>Which URLs to record (via filtering options)</li>
+    </ul>
+    <p>You can clear all stored data by uninstalling the Extension.</p>
+    
+    <h2>Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of any changes by updating the "Last Updated" date at the top of this page.</p>
+    
+    <h2>Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us through the Chrome Web Store listing or your preferred method of communication.</p>
+    
+    <script>
+        document.getElementById('date').textContent = new Date().toLocaleDateString('en-US', { 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric' 
+        });
+    </script>
+</body>
+</html>
